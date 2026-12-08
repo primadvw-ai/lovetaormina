@@ -1,4 +1,44 @@
 {
- "updated": null,
- "events": []
+ "updated": "2026-12-08T21:44:38.684Z",
+ "events": [
+  {
+   "id": "casa-di-babbo-natale-2026-11-29",
+   "category": "famiglie",
+   "title": "Casa di Babbo Natale",
+   "start": "2026-11-29",
+   "end": "2027-01-06",
+   "town": "Taormina",
+   "place": "Palazzo Duchi di Santo Stefano",
+   "sponda": "taormina",
+   "url": "https://www.strettoweb.com/2026/11/taormina-accende-la-magia-del-natale-da-dolcegabbana-al-capodanno-in-piazza-tutti-gli-appuntamenti/2183225/",
+   "sourceName": "StrettoWeb",
+   "source": "redazione"
+  },
+  {
+   "id": "il-natale-con-la-vista-piu-bella-luci-e-albero-di-natale-2026-11-29",
+   "category": "cultura",
+   "title": "Il Natale con la vista più bella: luci e albero di Natale",
+   "start": "2026-11-29",
+   "end": "2027-01-06",
+   "town": "Taormina",
+   "place": "Piazza IX Aprile",
+   "sponda": "taormina",
+   "url": "https://www.strettoweb.com/2026/11/taormina-accende-la-magia-del-natale-da-dolcegabbana-al-capodanno-in-piazza-tutti-gli-appuntamenti/2183225/",
+   "sourceName": "StrettoWeb",
+   "source": "redazione"
+  },
+  {
+   "id": "mercatino-di-natale-2026-12-20",
+   "category": "mercato",
+   "title": "Mercatino di Natale",
+   "start": "2026-12-20",
+   "end": "2027-01-06",
+   "town": "Taormina",
+   "place": "Piazza del Carmine",
+   "sponda": "taormina",
+   "url": "https://www.strettoweb.com/2026/11/taormina-accende-la-magia-del-natale-da-dolcegabbana-al-capodanno-in-piazza-tutti-gli-appuntamenti/2183225/",
+   "sourceName": "StrettoWeb",
+   "source": "redazione"
+  }
+ ]
 }
