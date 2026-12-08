@@ -4,9 +4,9 @@ export const DEFAULT_LANG: Lang = 'it';
 
 /** Nomi delle sezioni nell'URL, per lingua */
 export const ROUTES = {
-  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti' },
-  de: { esperienze: 'erlebnisse', notizie: 'news', eventi: 'veranstaltungen', mercati: 'wochenmaerkte', localita: 'orte', bike: 'mit-dem-rad', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'partner-werden', chi: 'ueber-uns', privacy: 'datenschutz', crediti: 'bildnachweise' },
-  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits' },
+  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti', network: 'il-network' },
+  de: { esperienze: 'erlebnisse', notizie: 'news', eventi: 'veranstaltungen', mercati: 'wochenmaerkte', localita: 'orte', bike: 'mit-dem-rad', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'partner-werden', chi: 'ueber-uns', privacy: 'datenschutz', crediti: 'bildnachweise', network: 'netzwerk' },
+  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits', network: 'network' },
 } as const;
 export type Section = keyof (typeof ROUTES)['it'];
 
@@ -413,9 +413,9 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     en: { t: "Taormina and around: what to see", d: "Taormina, Giardini Naxos, Castelmola, Isola Bella and Savoca: what to see on the Ionian Riviera, with upcoming events." },
   },
   bike: {
-    it: { t: "Taormina in bici", d: "Percorsi in bici intorno a Taormina." },
-    de: { t: "Taormina mit dem Rad", d: "Radrouten rund um Taormina." },
-    en: { t: "Taormina by bike", d: "Bike routes around Taormina." },
+    it: { t: "Taormina in bici: percorsi, GPX e QR", d: "Giardini Naxos, Letojanni e Forza d’Agrò, Castelmola e le Gole dell’Alcantara: percorsi in bici con tracciato, profilo e traccia GPX." },
+    de: { t: "Taormina mit dem Rad: Routen, GPX und QR", d: "Giardini Naxos, Letojanni und Forza d’Agrò, Castelmola und die Alcantara-Schlucht: Radrouten mit Verlauf, Profil und GPX-Track." },
+    en: { t: "Taormina by bike: routes, GPX and QR", d: "Giardini Naxos, Letojanni and Forza d’Agrò, Castelmola and the Alcantara gorge: bike routes with outline, profile and GPX track." },
   },
   partner: {
     it: { t: "Diventa partner di Lovetaormina", d: "Hotel, ristoranti, lidi e operatori di Taormina: una scheda in tre lingue con link diretto alla vostra prenotazione, senza commissioni." },

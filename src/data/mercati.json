@@ -1,5 +1,5 @@
 {
- "_note": "Mercato settimanale da eventiesagre.it (scheda 2021-2023, da verificare con il Comune); Natale 2026 da strettoweb.com (24 novembre 2026), raccolti l'8 dicembre 2026.",
+ "_note": "Mercato settimanale da eventiesagre.it (scheda 2021-2023, da verificare con il Comune); Natale 2026 da strettoweb.com (24 novembre 2026), raccolti l'8 dicembre 2026. Dal 12/2/2025 il mercato del mercoledì si tiene in piazza Von Gloeden (vaitaormina.com, radiotaormina.it).",
  "updated": "2026-12-08",
  "page": {
   "brand": "Lovetaormina",
@@ -40,7 +40,7 @@
   {
    "day": 3,
    "town": "Taormina",
-   "where": "Mercato settimanale",
+   "where": "Piazza Von Gloeden",
    "sponda": "taormina",
    "type": "settimanale",
    "weeks": null,
