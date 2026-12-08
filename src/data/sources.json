@@ -1,0 +1,81 @@
+{
+ "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | jsonld | manual | openmeteo.",
+ "news": [
+  {
+   "id": "gnews",
+   "name": "Google News",
+   "type": "rss",
+   "gnews": true,
+   "filter": true,
+   "url": "https://news.google.com/rss/search?q=%22Taormina%22%20OR%20%22Giardini%20Naxos%22%20OR%20%22Castelmola%22%20OR%20%22Letojanni%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+  }
+ ],
+ "events": [
+  {
+   "id": "redazione",
+   "name": "Redazione Lovetaormina",
+   "type": "manual",
+   "items": [
+    {
+     "title": "Il Natale con la vista più bella: luci e albero di Natale",
+     "category": "cultura",
+     "start": "2026-11-29",
+     "end": "2027-01-06",
+     "town": "Taormina",
+     "place": "Piazza IX Aprile",
+     "sponda": "taormina",
+     "url": "https://www.strettoweb.com/2026/11/taormina-accende-la-magia-del-natale-da-dolcegabbana-al-capodanno-in-piazza-tutti-gli-appuntamenti/2183225/",
+     "sourceName": "StrettoWeb"
+    },
+    {
+     "title": "Casa di Babbo Natale",
+     "category": "famiglie",
+     "start": "2026-11-29",
+     "end": "2027-01-06",
+     "town": "Taormina",
+     "place": "Palazzo Duchi di Santo Stefano",
+     "sponda": "taormina",
+     "url": "https://www.strettoweb.com/2026/11/taormina-accende-la-magia-del-natale-da-dolcegabbana-al-capodanno-in-piazza-tutti-gli-appuntamenti/2183225/",
+     "sourceName": "StrettoWeb"
+    },
+    {
+     "title": "Mercatino di Natale",
+     "category": "mercato",
+     "start": "2026-12-20",
+     "end": "2027-01-06",
+     "town": "Taormina",
+     "place": "Piazza del Carmine",
+     "sponda": "taormina",
+     "url": "https://www.strettoweb.com/2026/11/taormina-accende-la-magia-del-natale-da-dolcegabbana-al-capodanno-in-piazza-tutti-gli-appuntamenti/2183225/",
+     "sourceName": "StrettoWeb"
+    }
+   ]
+  },
+  {
+   "id": "eventiesagre-me",
+   "name": "Eventi e Sagre",
+   "type": "jsonld",
+   "url": [
+    "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Sicilia/ME/cit/rilib",
+    "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Sicilia/ME/cit/rilib"
+   ],
+   "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+   "lakeOnly": true,
+   "max": 80
+  }
+ ],
+ "weather": [
+  {
+   "id": "taormina",
+   "name": "Taormina",
+   "lat": 37.8516,
+   "lon": 15.2853
+  },
+  {
+   "id": "naxos",
+   "name": "Giardini Naxos",
+   "lat": 37.8277,
+   "lon": 15.2696
+  }
+ ]
+}

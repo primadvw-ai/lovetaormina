@@ -1,0 +1,98 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Taormina",
+   "img": "/img/hero-2.jpg",
+   "cat": "spiagge",
+   "place": "Taormina",
+   "t": {
+    "it": "Taormina, tour e attività",
+    "de": "Taormina, Touren und Aktivitäten",
+    "en": "Taormina, tours and activities"
+   },
+   "s": {
+    "it": "Gite in barca, grotte e degustazioni",
+    "de": "Bootsausflüge, Grotten und Verkostungen",
+    "en": "Boat trips, caves and tastings"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "de": "1-8 Stunden",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Etna",
+   "img": "/img/xp-etna.jpg",
+   "cat": "sport",
+   "place": "Etna",
+   "t": {
+    "it": "Escursioni sull'Etna",
+    "de": "Ausflüge auf den Ätna",
+    "en": "Etna excursions"
+   },
+   "s": {
+    "it": "In jeep, a piedi o con le guide vulcanologiche",
+    "de": "Im Jeep, zu Fuß oder mit Vulkanführern",
+    "en": "By jeep, on foot or with volcano guides"
+   },
+   "dur": {
+    "it": "4-8 ore",
+    "de": "4-8 Stunden",
+    "en": "4-8 hours"
+   }
+  },
+  {
+   "q": "Syracuse",
+   "img": "/img/gyg-siracusa.jpg",
+   "cat": "cultura",
+   "place": "Siracusa",
+   "t": {
+    "it": "Siracusa e Ortigia",
+    "de": "Syrakus und Ortigia",
+    "en": "Syracuse and Ortigia"
+   },
+   "s": {
+    "it": "Gite in giornata da Taormina",
+    "de": "Tagesausflüge ab Taormina",
+    "en": "Day trips from Taormina"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  },
+  {
+   "q": "Aeolian Islands",
+   "img": "/img/gyg-eolie.jpg",
+   "cat": "barca",
+   "place": "Isole Eolie",
+   "t": {
+    "it": "Le Isole Eolie",
+    "de": "Die Äolischen Inseln",
+    "en": "The Aeolian Islands"
+   },
+   "s": {
+    "it": "Lipari, Vulcano e Stromboli in barca",
+    "de": "Lipari, Vulcano und Stromboli mit dem Boot",
+    "en": "Lipari, Vulcano and Stromboli by boat"
+   },
+   "dur": {
+    "it": "1 giorno",
+    "de": "1 Tag",
+    "en": "1 day"
+   }
+  }
+ ],
+ "places": {
+  "taormina": "Taormina",
+  "isola-bella-e-mazzaro": "Isola Bella",
+  "giardini-naxos": "Giardini Naxos",
+  "castelmola": "Castelmola",
+  "savoca": "Savoca"
+ }
+}
