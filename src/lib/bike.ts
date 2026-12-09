@@ -1,7 +1,7 @@
 import type { Lang } from './i18n';
 import bikeData from '../data/bike.json';
 
-export type BikeCat = 'costa' | 'interno';
+export type BikeCat = 'costa' | 'interno' | 'etna';
 export type Diff = 'easy' | 'mid' | 'hard';
 export interface BikeRoute {
   cat: BikeCat; n: number; name: string; slug: string; diff: Diff; km: number; gain: number;
@@ -12,11 +12,12 @@ export interface BikeRoute {
   poly: [number, number][] | null; prof: [number, number][] | null;
 }
 export const routes = bikeData as unknown as BikeRoute[];
-export const CATS: BikeCat[] = ['costa', 'interno'];
+export const CATS: BikeCat[] = ['costa', 'interno', 'etna'];
 
 export const CAT: Record<BikeCat, { label: Record<Lang, string>; claim: Record<Lang, string>; intro: Record<Lang, string>; map: string }> = {
   costa: { label: {"it": "Riviera Ionica", "de": "Ionische Riviera", "en": "Ionian Riviera"}, claim: {"it": "Il mare sotto Taormina", "de": "Das Meer unter Taormina", "en": "The sea below Taormina"}, intro: {"it": "La baia di Naxos e la costa verso Capo Sant’Alessio, tra lungomari e borghi arroccati.", "de": "Die Bucht von Naxos und die Küste Richtung Capo Sant’Alessio, zwischen Promenaden und Bergdörfern.", "en": "The bay of Naxos and the coast towards Capo Sant’Alessio, between promenades and hilltop villages."}, map: '' },
   interno: { label: {"it": "Entroterra", "de": "Hinterland", "en": "Inland"}, claim: {"it": "Borghi in quota e la valle dell’Alcantara", "de": "Bergdörfer und das Alcantara-Tal", "en": "Hill villages and the Alcantara valley"}, intro: {"it": "La salita a Castelmola sopra Taormina e la strada verso le gole di basalto dell’Alcantara, con l’Etna sullo sfondo.", "de": "Der Anstieg nach Castelmola über Taormina und die Straße zu den Basaltschluchten des Alcantara, mit dem Ätna im Hintergrund.", "en": "The climb to Castelmola above Taormina and the road to the basalt gorges of the Alcantara, with Etna in the background."}, map: '' },
+  etna: { label: {"it": "Etna", "de": "Ätna", "en": "Etna"}, claim: {"it": "Sul vulcano, tra pinete e vigne", "de": "Auf den Vulkan, zwischen Kiefern und Reben", "en": "Up the volcano, among pines and vines"}, intro: {"it": "Il versante nord dell’Etna, a un’ora da Taormina: la salita a Piano Provenzana e la strada del vino tra Linguaglossa e Randazzo.", "de": "Die Nordseite des Ätna, eine Stunde von Taormina: der Anstieg nach Piano Provenzana und die Weinstraße zwischen Linguaglossa und Randazzo.", "en": "The north side of Etna, an hour from Taormina: the climb to Piano Provenzana and the wine road between Linguaglossa and Randazzo."}, map: '' },
 };
 
 export const DIFF: Record<Diff, Record<Lang, string>> = {
@@ -30,6 +31,11 @@ export const NOTES: Record<string, Record<Lang, string>> = {
   forza: {"it": "Tratto costiero sulla statale, finale in salita. Sola andata.", "de": "Küstenabschnitt auf der Staatsstraße, Schlussanstieg. Einfache Strecke.", "en": "Coastal stretch on the main road, uphill finish. One way."},
   castelmola: {"it": "Salita ripida e costante. Per ciclisti allenati o in e-bike.", "de": "Steiler, gleichmäßiger Anstieg. Für Trainierte oder mit E-Bike.", "en": "A steep, steady climb. For fit riders or e-bikes."},
   alcantara: {"it": "Salita graduale su strada statale con traffico. Sola andata.", "de": "Allmählicher Anstieg auf der Staatsstraße mit Verkehr. Einfache Strecke.", "en": "A gradual climb on a main road with traffic. One way."},
+  provenzana: {"it": "Salita lunga e costante, aperta al traffico. In quota fa freddo anche d’estate. Per ciclisti allenati o in e-bike.", "de": "Langer, gleichmäßiger Anstieg mit Verkehr. In der Höhe ist es auch im Sommer kalt. Für Trainierte oder mit E-Bike.", "en": "A long, steady climb open to traffic. It is cold at altitude even in summer. For fit riders or e-bikes."},
+  vino: {"it": "Saliscendi su strada statale con traffico. Sola andata; si può rientrare con il treno della Circumetnea da Randazzo.", "de": "Auf und ab auf der Staatsstraße mit Verkehr. Einfache Strecke; zurück mit der Circumetnea-Bahn ab Randazzo möglich.", "en": "Rolling main road with traffic. One way; you can return on the Circumetnea railway from Randazzo."},
+  cottone: {"it": "Tutto in piano, adatto a tutti. Sola andata; si torna sulla stessa strada.", "de": "Ganz flach, für alle. Einfache Strecke; zurück auf demselben Weg.", "en": "Entirely flat, for everyone. One way; back the same way."},
+  savoca: {"it": "Salita breve ma ripida. Per ciclisti allenati o in e-bike.", "de": "Kurzer, aber steiler Anstieg. Für Trainierte oder mit E-Bike.", "en": "A short but steep climb. For fit riders or e-bikes."},
+  francavilla: {"it": "Strade provinciali con salite impegnative nel finale. Per ciclisti allenati o in e-bike.", "de": "Provinzstraßen mit anspruchsvollen Anstiegen am Schluss. Für Trainierte oder mit E-Bike.", "en": "Provincial roads with demanding climbs at the end. For fit riders or e-bikes."},
 };
 
 export const fmtKm = (km: number, lang: Lang) => (lang === 'en' ? String(km) : String(km).replace('.', ','));

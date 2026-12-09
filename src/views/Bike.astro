@@ -11,9 +11,9 @@ const T = t(lang);
 const L = (o: Record<Lang, string>) => o[lang];
 const jsonld = crumbs([{ name: 'Lovetaormina', url: url(lang) }, { name: T.nav.bike, url: alternates[lang] }]);
 const intro = L({
-  it: `${routes.length} percorsi tra la Riviera Ionica e l’entroterra: la discesa a Giardini Naxos, la costa fino a Forza d’Agrò, la salita a Castelmola e la valle dell’Alcantara. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
-  de: `${routes.length} Routen zwischen Ionischer Riviera und Hinterland: die Abfahrt nach Giardini Naxos, die Küste bis Forza d’Agrò, der Anstieg nach Castelmola und das Alcantara-Tal. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
-  en: `${routes.length} routes between the Ionian Riviera and the hinterland: the descent to Giardini Naxos, the coast to Forza d’Agrò, the climb to Castelmola and the Alcantara valley. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
+  it: `${routes.length} percorsi tra la Riviera Ionica, l’entroterra e l’Etna: Giardini Naxos e la costa, Castelmola, l’Alcantara, i borghi del Padrino, la salita a Piano Provenzana e la strada del vino. Per ognuno trovi distanza, dislivello e difficoltà, il tracciato, il profilo e la traccia GPX.`,
+  de: `${routes.length} Routen zwischen Ionischer Riviera, Hinterland und Ätna: Giardini Naxos und die Küste, Castelmola, die Alcantara, die Dörfer des Paten, der Anstieg nach Piano Provenzana und die Weinstraße. Zu jeder Route gibt es Distanz, Höhenmeter, Schwierigkeit, Verlauf, Höhenprofil und GPX-Track.`,
+  en: `${routes.length} routes between the Ionian Riviera, the hinterland and Etna: Giardini Naxos and the coast, Castelmola, the Alcantara, the Godfather villages, the climb to Piano Provenzana and the wine road. Each comes with distance, climbing, difficulty, route outline, elevation profile and GPX track.`,
 });
 const kmLabel = (r: any) => `${fmtKm(r.km, lang)} km${oneWay(r) ? ' ' + L({ it: 'solo andata', de: 'einfach', en: 'one way' }) : ''}`;
 ---
