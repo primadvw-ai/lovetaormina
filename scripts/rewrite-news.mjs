@@ -149,10 +149,12 @@ function evCategory(text) {
   return 'altro';
 }
 async function askTool(system, user, maxTokens, schema) {
-  const body = { model: await pickModel(), max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }], tools: [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }], tool_choice: { type: 'tool', name: 'rispondi' } };
+  const body = { model: await pickModel(), max_tokens: maxTokens, system: system + '\nRispondi esclusivamente chiamando lo strumento "rispondi", anche quando il risultato è una lista vuota.', messages: [{ role: 'user', content: user }], tools: [{ name: 'rispondi', description: 'Restituisci il risultato', input_schema: schema }], tool_choice: { type: 'auto' } };
   const j = await api('messages', body);
   const tool = (j.content || []).find((c) => c.type === 'tool_use');
-  return tool ? tool.input : {};
+  if (tool) return tool.input;
+  const m = (j.content || []).map((c) => c.text || '').join('').match(/\{[\s\S]*\}/);
+  try { return m ? JSON.parse(m[0]) : {}; } catch { return {}; }
 }
 async function extractEvents() {
   const feed = await readJson(new URL('feed.json', DATA), { items: [] });
