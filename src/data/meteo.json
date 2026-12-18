@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-18T14:58:55.871Z",
+ "updated": "2026-12-18T20:30:10.237Z",
  "points": [
   {
    "id": "taormina",
    "name": "Taormina",
    "lat": 37.8516,
    "lon": 15.2853,
-   "temp": 15.1,
+   "temp": 10.3,
    "code": 1,
-   "wind": 9,
-   "gust": 18.7,
-   "dir": 175,
-   "dirName": "S",
-   "time": "2026-12-18T15:45"
+   "wind": 10.5,
+   "gust": 20.2,
+   "dir": 311,
+   "dirName": "NO",
+   "time": "2026-12-18T21:30"
   },
   {
    "id": "naxos",
    "name": "Giardini Naxos",
    "lat": 37.8277,
    "lon": 15.2696,
-   "temp": 16.5,
+   "temp": 11.7,
    "code": 1,
-   "wind": 9,
-   "gust": 18.7,
-   "dir": 175,
-   "dirName": "S",
-   "time": "2026-12-18T15:45"
+   "wind": 10.5,
+   "gust": 20.2,
+   "dir": 311,
+   "dirName": "NO",
+   "time": "2026-12-18T21:30"
   }
  ]
 }

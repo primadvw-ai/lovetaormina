@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:58:55.871Z",
+ "updated": "2026-12-18T20:30:10.237Z",
  "events": [
   {
    "id": "casa-di-babbo-natale-2026-11-29",
@@ -195,6 +195,19 @@
    "url": "https://www.balarm.it/eventi/il-natale-arriva-a-taormina-cosa-fare-fino-all-epifania-mercatini-concerti-e-tanto-altro-150192",
    "sourceName": "Balarm",
    "source": "redazione"
+  },
+  {
+   "id": "concerto-di-fine-anno-taoarte-con-orchestra-a-plettro-citta-di-taormin-2026-12-30",
+   "category": "cultura",
+   "title": "Concerto di fine anno TaoArte con Orchestra a Plettro Città di Taormina e Ensemble vocale del Coro Lirico Siciliano",
+   "start": "2026-12-30",
+   "end": "2026-12-30",
+   "town": "Taormina",
+   "place": "Teatro Antico",
+   "sponda": "taormina",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNMXhlcHh4cC1OR0FjZ0FVa2pPblRJbFoxclpXX1poZUh2TURnaGc4OVNTMl9YMmxEV0ZoU2hNNnhURzM3eUJLODRYR2h0a3hOUjJSME90aThydWVRMkFoTXFjdFBKWmlXa3gtYnZhT1VKTEpGV25uU2FzUG0zZlNzSEFQRllGc0loR2RMdmZWMDVaNmhCaHk5dFJleVhscllQY1RieHRoRUszSGQ4eURmaWZjZlBMc0VMbFdkdFVtS3BDeEgyclZiVWhsMWY4cE1SaUZReU9vV1Y1VlF3eTVKYXlrYVBKSXRLVFNXRjNkb2RzNGN3cjl1Q21sSV9zRDdSaXlpOHNkOWxtU25aRldrbUxaYU51S21Dd2V5UTZOTEp6bWNRV2hIbUNPRTAzY2M?oc=5",
+   "source": "notizie",
+   "sourceName": "MetroCT"
   },
   {
    "id": "countdown-di-capodanno-2026-12-31",
