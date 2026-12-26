@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:53:21.014Z",
+ "updated": "2026-12-26T20:06:44.911Z",
  "events": [
   {
    "id": "casa-di-babbo-natale-2026-11-29",
@@ -91,6 +91,19 @@
    "url": "https://www.balarm.it/eventi/il-natale-arriva-a-taormina-cosa-fare-fino-all-epifania-mercatini-concerti-e-tanto-altro-150192",
    "sourceName": "Balarm",
    "source": "redazione"
+  },
+  {
+   "id": "vetrina-dell-artigianato-siciliano-2026-12-27",
+   "category": "altro",
+   "title": "Vetrina dell'artigianato siciliano",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "town": "Taormina",
+   "place": "Piazza del Carmine",
+   "sponda": "taormina",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU3ZBc1NDNUROczdhamxiQTNZSnRXbFhlSzN5OFo3d1lhalZtak9TdzJNU3JLT3plMm5KVlBjN0JwSUJic1BqYWxFWFR0cWJsMHZyRWwxNW1FUEpyaW8wbWlzT0t5S0xyaDVwUHIyeURINEdiM0d4YUVXR0dzMVROYlJxbFlhUDJBUmZacFdHMGlNUFZ5bjEwVWlkZG9iek5lTE1UR0ozZl9raXp0dTlpOTdZWkduXzl1Zk5oRjdvN0VGa2RvYU9FVjVHSlVmaU0?oc=5",
+   "source": "notizie",
+   "sourceName": "Il Cittadino di Messina"
   },
   {
    "id": "the-black-blues-brothers-2026-12-28",
