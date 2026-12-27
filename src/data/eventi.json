@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:38:22.490Z",
+ "updated": "2026-12-27T15:17:33.639Z",
  "events": [
   {
    "id": "casa-di-babbo-natale-2026-11-29",
@@ -130,6 +130,19 @@
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNMXhlcHh4cC1OR0FjZ0FVa2pPblRJbFoxclpXX1poZUh2TURnaGc4OVNTMl9YMmxEV0ZoU2hNNnhURzM3eUJLODRYR2h0a3hOUjJSME90aThydWVRMkFoTXFjdFBKWmlXa3gtYnZhT1VKTEpGV25uU2FzUG0zZlNzSEFQRllGc0loR2RMdmZWMDVaNmhCaHk5dFJleVhscllQY1RieHRoRUszSGQ4eURmaWZjZlBMc0VMbFdkdFVtS3BDeEgyclZiVWhsMWY4cE1SaUZReU9vV1Y1VlF3eTVKYXlrYVBKSXRLVFNXRjNkb2RzNGN3cjl1Q21sSV9zRDdSaXlpOHNkOWxtU25aRldrbUxaYU51S21Dd2V5UTZOTEp6bWNRV2hIbUNPRTAzY2M?oc=5",
    "source": "notizie",
    "sourceName": "MetroCT"
+  },
+  {
+   "id": "capodanno-a-taormina-con-anna-safroncik-e-greta-tedeschi-2026-12-31",
+   "category": "cultura",
+   "title": "Capodanno a Taormina con Anna Safroncik e Greta Tedeschi",
+   "start": "2026-12-31",
+   "end": "2027-01-01",
+   "town": "Taormina",
+   "place": "Piazza Duomo",
+   "sponda": "taormina",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNk44Rjh4U25XYi1EcGw1V3JxMVAyd3RjQXVJNTR3bFFiNWlJZzlpT2lzYlM1akJMajhMeThvanRYZ1ZTYzU5TXB6TTF0VWgzN09xbDV6OTMxeHBXVVk2eWtMVVdiWmZheGFEbmdNTGl6UXpGLS1YcW1KM0t6T1NSakpfYkNkOTYzTXZjSmNkQXc5Ylp3Tkkyc0FrYmpoZ1lJbUlOMGZLWFl4RUtyMk92cUVkeGJEeGs?oc=5",
+   "source": "notizie",
+   "sourceName": "TaorminaNews24"
   },
   {
    "id": "countdown-di-capodanno-2026-12-31",
