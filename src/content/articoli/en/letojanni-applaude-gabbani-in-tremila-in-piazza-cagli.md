@@ -8,6 +8,7 @@ image: "/img/hero-1.jpg"
 source: "TaorminaNews24"
 sourceUrl: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUdBNFFvRFpPV0pxdW9iYnpuWXpKd2N2U1dSb2lNcTQzcFhlZ2Z4VmM4ajJNRWZWOUQyUV9JbjQxWDFqXzZFVlJnTFpUeFBOYzZZU24zeTB0RWcwSm1qbll6VWV0bEMxYWVHMXVzS1B4NWpVXzlVX0tTTkpRQktzUXJqUHNaYndrQlBTMjdHRWJYT2dxbldpZFpWdnJ1TFQtNlduemQySWNhb1FZNjAtMjZiZDRMbHZJemt3U1pGMGQ?oc=5"
 news: true
+draft: true
 ---
 A packed Piazza Cagli and plenty of applause: Italian performer Gabbani has returned to Letojanni, and this time the evening turned into a triumph.
 

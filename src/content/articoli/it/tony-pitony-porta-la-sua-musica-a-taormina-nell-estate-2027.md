@@ -8,6 +8,7 @@ image: "/img/hero-1.jpg"
 source: "Palermomania.it"
 sourceUrl: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU2hST1NqalU5MkNCZ2doM1lFYzY1b3NrYW45SWJfQks5LS00MnhSZ2JEQ3h6WmZhNzlBUXlFVnRCMGJWX3JpczNxSnhIVlpVZG1NWHFwN19ENFhoanNQVjNwNWt1YW5YaVl1MDh3X0RIWU5SMktlcXVvSlBSSXZuaGFxWHRiYXZfenduM2N3QjNMVlpyTHNWQlVnRlkxVFRKTVZzckhucUxQUUVZWEJiUEk2VTJ6M3cyRF9aVms0cm8tM19RRmZibFBsSDJCQ0toTno0WFhVUzNVQQ?oc=5"
 news: true
+draft: true
 ---
 L'estate 2027 si annuncia già con un nome di richiamo per la Sicilia. Tony Pitony ha in programma due concerti sull'isola, a distanza di un solo giorno l'uno dall'altro.
 
